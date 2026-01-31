@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --discord-dark: #23272A;
+    --discord-blue: #5865f2;
+    --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --bg-light: #f4f4f4;
+}
+
+body {
+    font-family:var(--font-main);
+    background-color: var(--bg-light);
+    color: #111;
+    line-height: 1.4;
+}
+
+header {
+    background-image: url("/Assets/Image/headerD.png");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    height: 505px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 30px;
+}
+
+header h1 {
+    font-family:'Luckiest Guy', cursive;
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+    justify-self: start;
+    text-align: start;
+    width: 70%;
+    margin-top: 20px;
+}
+
+header button {
+    width: 370px;
+    height: 54px;
+    margin: 16px 0px;
+    font-size: 22px;
+    font-family: var(--font-main);
+    font-weight: 400;
+    border-radius: 28px;
+    justify-content: center;
+    border: none;
+}
+
+header .btn_windows {
+    background-color: #fff;
+    color: var(--discord-dark);
+}
+
+header .btn_windows:hover {
+    background-color: antiquewhite;
+    box-shadow: 3px 3px;
+}
+
+header .btn_browser {
+    background-color: var(--discord-dark);
+    color: #fff;
+}
+
+header .btn_browser:hover {
+    background-color: #333;
+    box-shadow: 3px 3px;
+}
+
+header p {
+    font-family: var(--font-main);
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: start;
+    margin-top: 10px;
+    justify-self: center;
+    padding: 20px 0px;
+    max-width: 760px;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    margin: 20px 0px;
+}
+
+section img {
+    width: 100%;
+    justify-self: center;
+}
+
+section h3 {
+    font-family: var(--font-main);
+    font-weight: 800;
+    font-size: 1.6rem;
+    padding: 10px;
+    color: var(--discord-dark);
+}
+
+section p {
+    font-weight: 400;
+    font-size: 1rem;
+    padding: 10px;
+    color: var(--discord-dark);
+}
+
+section h2 {
+    font-family: 'Luckiest Guy', cursive;;
+    font-weight: 800;
+    font-size: 2rem;
+    padding: 10px;
+    color: var(--discord-dark);
+}
+
+footer {
+    width: 100vw;
+    height: 140px;
+    background-color: var(--discord-dark);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer img {
+    width: 180px;
+    height: 100px;
+    filter: invert(1) brightness(100);
+}
+
+@media (min-width: 768px) {
+    header {
+        justify-content: center;
+        align-items: center;
+    }
+
+    header h1 {
+        font-size: 3rem;
+        width: 30%;
+        text-align: center;
+        padding: 30px;
+    }
+
+    header p {
+        text-align: center;
+    }
+
+    section {
+        align-items: center;
+        justify-content: space-between;
+        padding: 60px 20%;
+    }
+
+    section.Left {
+        flex-direction: row;
+    }
+
+    section.Right {
+        flex-direction: row-reverse;
+    }
+
+    section .sectText {
+        justify-items: center;
+        width: 350px;
+    }
+
+    section .sectText p {
+        width: 350px;
+    }
+
+    section h3, section h2 {
+        font-size: 2.5rem;
+    }
+
+    section.Center .sectText {
+        width: 100%;
+    }
+
+    section.Center .sectText p{
+        width: 80%;
+    }
+
+    section.Center .sectText h2{
+        width: 60%;
+        text-align: center;
+
+    }
+}
